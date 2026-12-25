@@ -1,0 +1,10 @@
+# Large binary game assets & release archive (upload ZIP via GitHub Releases, not Git)
+*.zip
+WALL-E_Steam_CZ_PL_Mod/data_cz/
+WALL-E_Steam_CZ_PL_Mod/data_pl/
+WALL-E_Steam_CZ_PL_Mod/data_common/
+*.bik
+*.sdx
+*.SDX
+*.DPC
+STEAM_GUIDE_BBCODE.txt
